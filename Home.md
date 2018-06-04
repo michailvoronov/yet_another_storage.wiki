@@ -1,4 +1,4 @@
-# yet_another_storage
+# Yet Another Storage
 
 ## Basic definitions
 **Physical volume (PV)** - a single physical storage unit that could be accessed by special device class.
